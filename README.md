@@ -88,7 +88,7 @@ PASS: received 41
 PASS: received 55
 ```
 
-![Simulation waveform](waveform.png)
+![Simulation waveform](images/waveform.png)
 
 ## Limitations and future work
 
